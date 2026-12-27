@@ -30,7 +30,7 @@
     "ci-info": "4.0.0",
     "enquirer": "2.4.1",
     "node-fetch": "3.3.2",
-    "semver": "7.6.3",
+    "semver": "7.8.6",
     "untildify": "5.0.0",
     "which": "4.0.0",
     "yauzl-promise": "4.0.0"

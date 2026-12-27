@@ -67,7 +67,7 @@
     "pascalcase": "1.0.0",
     "prettier": "3.4.2",
     "prompts": "2.4.2",
-    "semver": "7.6.3",
+    "semver": "7.8.6",
     "smol-toml": "1.3.1",
     "terminal-link": "2.1.1",
     "yargs-parser": "21.1.1"
