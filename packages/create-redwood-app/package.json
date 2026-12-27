@@ -41,7 +41,7 @@
     "execa": "5.1.1",
     "fs-extra": "11.2.0",
     "klaw-sync": "6.0.0",
-    "semver": "7.6.3",
+    "semver": "7.8.6",
     "systeminformation": "5.23.8",
     "terminal-link": "2.1.1",
     "tsx": "4.19.2",
